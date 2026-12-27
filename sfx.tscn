@@ -1,0 +1,138 @@
+[gd_scene load_steps=23 format=3]
+
+[ext_resource type="Script" path="res://addons/sfx_trigger/sfx_trigger.gd" id="trigger"]
+[ext_resource type="Script" path="res://addons/sfx_trigger/sfx_event.gd" id="event"]
+[ext_resource type="AudioStream" path="res://sounds/SCIFI_WPN_Laser_Pistol_01.wav" id="laser"]
+[ext_resource type="AudioStream" path="res://sounds/SCIFI_IMP_Shield_Hit_01.wav" id="shield_hit"]
+[ext_resource type="AudioStream" path="res://sounds/SCIFI_EXP_Small_01.wav" id="explosion"]
+[ext_resource type="AudioStream" path="res://sounds/SCIFI_TEC_Door_Open_01.wav" id="door_open"]
+[ext_resource type="AudioStream" path="res://sounds/SCIFI_UI_Radar_Ping_01.wav" id="radar_ping"]
+[ext_resource type="AudioStream" path="res://sounds/minimal_click_01.wav" id="ui_click"]
+[ext_resource type="AudioStream" path="res://sounds/SCIFI_UI_Confirm_01.wav" id="ui_confirm"]
+[ext_resource type="AudioStream" path="res://sounds/glass_error_01.wav" id="ui_error"]
+[ext_resource type="AudioStream" path="res://sounds/SCIFI_SIG_Transmission_Start_01.wav" id="transmission"]
+[ext_resource type="AudioStream" path="res://sounds/SCIFI_ALM_Alert_Beeps_01.wav" id="alarm"]
+
+[sub_resource type="Resource" id="event_laser"]
+script = ExtResource("event")
+id = &"laser"
+stream = ExtResource("laser")
+bus = &"SFX"
+volume_db = -6.0
+pitch_jitter = 0.06
+volume_jitter_db = 1.5
+cooldown = 0.07
+priority = 1
+group = &""
+
+[sub_resource type="Resource" id="event_shield_hit"]
+script = ExtResource("event")
+id = &"shield_hit"
+stream = ExtResource("shield_hit")
+bus = &"SFX"
+volume_db = -6.0
+pitch_jitter = 0.06
+volume_jitter_db = 1.5
+cooldown = 0.12
+priority = 2
+group = &""
+
+[sub_resource type="Resource" id="event_explosion"]
+script = ExtResource("event")
+id = &"explosion"
+stream = ExtResource("explosion")
+bus = &"SFX"
+volume_db = -2.0
+pitch_jitter = 0.06
+volume_jitter_db = 1.5
+cooldown = 0.1
+priority = 3
+group = &""
+
+[sub_resource type="Resource" id="event_door_open"]
+script = ExtResource("event")
+id = &"door_open"
+stream = ExtResource("door_open")
+bus = &"SFX"
+volume_db = -6.0
+pitch_jitter = 0.03
+volume_jitter_db = 1.0
+cooldown = 0.4
+priority = 2
+group = &""
+
+[sub_resource type="Resource" id="event_radar_ping"]
+script = ExtResource("event")
+id = &"radar_ping"
+stream = ExtResource("radar_ping")
+bus = &"UI"
+volume_db = -10.0
+pitch_jitter = 0.0
+volume_jitter_db = 0.0
+cooldown = 1.0
+priority = 0
+group = &""
+
+[sub_resource type="Resource" id="event_ui_click"]
+script = ExtResource("event")
+id = &"ui_click"
+stream = ExtResource("ui_click")
+bus = &"UI"
+volume_db = -8.0
+pitch_jitter = 0.03
+volume_jitter_db = 0.5
+cooldown = 0.04
+priority = 4
+group = &""
+
+[sub_resource type="Resource" id="event_ui_confirm"]
+script = ExtResource("event")
+id = &"ui_confirm"
+stream = ExtResource("ui_confirm")
+bus = &"UI"
+volume_db = -3.0
+pitch_jitter = 0.0
+volume_jitter_db = 0.0
+cooldown = 0.15
+priority = 4
+group = &""
+
+[sub_resource type="Resource" id="event_ui_error"]
+script = ExtResource("event")
+id = &"ui_error"
+stream = ExtResource("ui_error")
+bus = &"UI"
+volume_db = -6.0
+pitch_jitter = 0.0
+volume_jitter_db = 0.0
+cooldown = 0.2
+priority = 4
+group = &""
+
+[sub_resource type="Resource" id="event_transmission"]
+script = ExtResource("event")
+id = &"transmission"
+stream = ExtResource("transmission")
+bus = &"UI"
+volume_db = 6.0
+pitch_jitter = 0.0
+volume_jitter_db = 0.0
+cooldown = 0.5
+priority = 5
+group = &"alert"
+
+[sub_resource type="Resource" id="event_alarm"]
+script = ExtResource("event")
+id = &"alarm"
+stream = ExtResource("alarm")
+bus = &"UI"
+volume_db = 9.0
+pitch_jitter = 0.0
+volume_jitter_db = 0.0
+cooldown = 3.0
+priority = 9
+group = &"alert"
+
+[node name="Sfx" type="Node"]
+script = ExtResource("trigger")
+events = Array[ExtResource("event")]([SubResource("event_laser"), SubResource("event_shield_hit"), SubResource("event_explosion"), SubResource("event_door_open"), SubResource("event_radar_ping"), SubResource("event_ui_click"), SubResource("event_ui_confirm"), SubResource("event_ui_error"), SubResource("event_transmission"), SubResource("event_alarm")])

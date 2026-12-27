@@ -1,0 +1,13 @@
+THE TEN SOUNDS IN THIS FOLDER
+Copyright (c) 2026 Kelvarion
+
+These files are not covered by the MIT license of the code.
+
+You may use them in your own games, apps and videos, free or paid, edited or
+not, without a credit. You may keep them in forks and copies of this project.
+
+You may not sell or share the sound files on their own or in a sound library or
+asset pack, claim that you made the unedited sounds, or register them with a
+content identification system such as YouTube Content ID.
+
+The sounds are provided "as is", without warranty of any kind.
