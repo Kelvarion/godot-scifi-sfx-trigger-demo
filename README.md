@@ -6,7 +6,9 @@ ten sci-fi and UI sounds, and a screen where you can compare it with plain `Audi
 If this saved you an hour, a quick star rating or 1-line comment on our itch.io page helps a tiny indie studio show up in search.
 [Rate or comment on itch.io](https://kelvarion.itch.io/free-sci-fi-sound-effects-for-games)
 
-The sounds are ten of the 650 in our paid libraries: [Sci-Fi & Tactical SFX, 314 sounds](https://kelvarion.itch.io/sci-fi-tactical-sfx?utm_source=godot-sfx-demo) | [all three libraries, 650 sounds](https://itch.io/s/247290/complete-indie-sfx-bundle-650-game-sounds?utm_source=godot-sfx-demo)
+The sounds are ten of the 789 in our paid libraries: [Sci-Fi & Tactical SFX, 314 sounds](https://kelvarion.itch.io/sci-fi-tactical-sfx?utm_source=godot-sfx-demo) | [all three libraries, 789 sounds](https://itch.io/s/247290/complete-indie-sfx-bundle-789-game-sounds?utm_source=godot-sfx-demo)
+
+**Listen in your browser:** [20 free sounds from the sci-fi library](https://kelvarionworks.com/assets/sound-previews/sci-fi-tactical-sfx/?utm_source=github)
 
 ![The demo after the crowded fight test](docs/demo.png)
 
